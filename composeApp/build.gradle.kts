@@ -63,11 +63,11 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
-        // AdMob "Mesai Ol" (Android): YALNIZ şerit. Birim açılana kadar boş = Google test birimi (AdMob.SERIT).
+        // AdMob "Mesai Ol" (Android ~3839304396, 2026-12-10): YALNIZ şerit "Ana ekran serit". Debug'da Google test birimi.
         // Deneme (debug) derlemesinde Google'ın TEST birimleri — kendi reklamına tıklamak hesabı kapattırır.
         buildConfigField("boolean", "REKLAM_TEST", "false")
-        buildConfigField("String", "SERIT_BIRIMI", "\"\"")
-                manifestPlaceholders["admobUygulama"] = "ca-app-pub-3940256099942544~3347511713"
+        buildConfigField("String", "SERIT_BIRIMI", "\"ca-app-pub-6396011409934303/4134817862\"")
+                manifestPlaceholders["admobUygulama"] = "ca-app-pub-6396011409934303~3839304396"
     }
     buildFeatures { buildConfig = true }
     signingConfigs {

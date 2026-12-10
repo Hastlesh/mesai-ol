@@ -29,8 +29,8 @@ targets:
         CADisableMinimumFrameDurationOnPhone: true
         # Apple takip izni penceresindeki açıklama (reklam için zorunlu)
         NSUserTrackingUsageDescription: "Reklamların sana daha uygun olması için kullanılır. İzin vermesen de uygulamanın tamamı ücretsiz çalışır."
-        # Google Mobile Ads: AdMob uygulama kimliği (açılana kadar Google'ın test kimliği)
-        GADApplicationIdentifier: ca-app-pub-3940256099942544~1458002511
+        # Google Mobile Ads: AdMob "Mesai Ol iOS" uygulama kimliği
+        GADApplicationIdentifier: ca-app-pub-6396011409934303~8302786871
         SKAdNetworkItems:
           - SKAdNetworkIdentifier: cstr6suwn9.skadnetwork
     settings:

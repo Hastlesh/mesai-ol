@@ -9,11 +9,11 @@ import ComposeApp
 final class Kopru: NSObject, IosKopru {
     static let paylasilan = Kopru()
 
-    // Yalnız alt şerit reklam; tam ekran / video reklam YOK. Birim açılana kadar Google'ın test birimi.
+    // Yalnız alt şerit reklam; tam ekran / video reklam YOK. AdMob "Mesai Ol iOS" ~8302786871; Debug'da test birimi.
     #if DEBUG
     private let seritBirimi = "ca-app-pub-3940256099942544/2435281174"
     #else
-    private let seritBirimi = "ca-app-pub-3940256099942544/2435281174"
+    private let seritBirimi = "ca-app-pub-6396011409934303/9195572854"
     #endif
     private var reklamBasladi = false
     private var izinSoruluyor = false
